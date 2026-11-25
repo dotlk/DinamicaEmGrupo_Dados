@@ -1,0 +1,14 @@
+# Manipulação e análise de dados
+pandas
+
+# Leitura e importação de arquivos Excel (.xlsx)
+openpyxl
+
+# Criação de gráficos e visualizações
+matplotlib
+
+# Ambiente interativo para execução dos notebooks
+jupyter
+
+# Kernel Python utilizado pelo Jupyter para executar os notebooks
+ipykernel

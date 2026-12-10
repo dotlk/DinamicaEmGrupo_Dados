@@ -21,18 +21,10 @@ Crie um ambiente virtual pelo terminal integrado do VS Code (`Ctrl + '`):
 python -m venv .venv
 ```
 
-Ative o ambiente virtual:
-
-**Windows (PowerShell):**
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
 Instale as dependências:
 
 ```bash
-pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ## Executando os notebooks
